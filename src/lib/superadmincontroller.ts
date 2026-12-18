@@ -158,3 +158,24 @@ export async function deleteAppVersion(id: number) {
     withAuth: true
   });
 }
+
+export interface Lead {
+  id: number;
+  Name: string;
+  Email: string;
+  Phone: string;
+  Type: string | null;
+  TypeName: string | null;
+  Status: string;
+  LeadSource: string;
+  Notes: string | null;
+  CreatedAt: string;
+  UpdatedAt: string;
+}
+
+export async function getLeads(): Promise<{ success: boolean; data: Lead[] }> {
+  return await apiClient('/superadmin/leads', {
+    method: 'GET',
+    withAuth: true
+  });
+}
