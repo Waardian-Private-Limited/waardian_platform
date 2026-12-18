@@ -1,6 +1,6 @@
 'use client';
 
-import { LogOut, Home, Building, Menu, ChevronDown, ChevronRight, Megaphone, Package, MapPin, ShieldCheck } from 'lucide-react';
+import { LogOut, Home, Building, Menu, ChevronDown, ChevronRight, Megaphone, Package, MapPin, ShieldCheck, UserPlus } from 'lucide-react';
 import Image from 'next/image';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { useEffect, useState } from 'react';
@@ -19,6 +19,7 @@ const tabMapping: Record<string, { label: string; icon: React.ComponentType<{ cl
   societies: { label: 'Societies', icon: Building },
   subscription: { label: 'Subscription', icon: Building },
   'opted-subscriptions': { label: 'Opted Subscriptions', icon: Package },
+  leads: { label: 'Leads', icon: UserPlus },
   'ad-management': { 
     label: 'Ad Management', 
     icon: Megaphone,
