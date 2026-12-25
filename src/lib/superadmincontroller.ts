@@ -168,7 +168,11 @@ export interface Lead {
   TypeName: string | null;
   Status: string;
   LeadSource: string;
+  /** Website form: demo, founding, referral, contact or whitelabel. Null for older leads. */
+  Form: string | null;
   Notes: string | null;
+  /** Form fields and attribution (landingPage, utm_*, referrer) sent by the website. */
+  Details: Record<string, string | number | boolean> | null;
   CreatedAt: string;
   UpdatedAt: string;
 }
